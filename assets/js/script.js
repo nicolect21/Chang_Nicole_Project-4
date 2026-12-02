@@ -1,10 +1,10 @@
 const categories = {
     weapons: {
         images: [
-            "../assets/img/Project 04 - Weapons Arrow.png",
-            "../assets/img/Project 04 - Weapons Axe.png",
-            "../assets/img/Project 04 - Weapons Magic.png",
-            "../assets/img/Project 04 - Weapons Sword.png"
+            "assets/img/Project 04 - Weapons Arrow.png",
+            "assets/img/Project 04 - Weapons Axe.png",
+            "assets/img/Project 04 - Weapons Magic.png",
+            "assets/img/Project 04 - Weapons Sword.png"
         ],
         index: 0,
         element: document.getElementById("weapons"),
@@ -13,9 +13,9 @@ const categories = {
     },
     armor: {
         images: [
-            "../assets/img/Project 04 - Armor Metal.PNG",
-            "../assets/img/Project 04 - Armor Nature.png",
-            "../assets/img/Project 04 - Armor Simple.PNG"
+            "assets/img/Project 04 - Armor Metal.PNG",
+            "assets/img/Project 04 - Armor Nature.png",
+            "assets/img/Project 04 - Armor Simple.PNG"
         ],
         index: 0,
         element: document.getElementById("armor"),
@@ -24,10 +24,10 @@ const categories = {
     },
     species: {
         images: [
-            "../assets/img/Project 04 - Character Drow.png",
-            "../assets/img/Project 04 - Character Elf .png",
-            "../assets/img/Project 04 - Character Human .png",
-            "../assets/img/Project 04 - Character Orc.png"
+            "assets/img/Project 04 - Character Drow.png",
+            "assets/img/Project 04 - Character Elf .png",
+            "assets/img/Project 04 - Character Human .png",
+            "assets/img/Project 04 - Character Orc.png"
         ],
         index: 0,
         element: document.getElementById("species"),
